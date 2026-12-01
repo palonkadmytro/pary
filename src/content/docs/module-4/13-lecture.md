@@ -431,7 +431,7 @@ if (!move_uploaded_file($file['tmp_name'], $target)) {
 
 - Якщо файли мусять лежати в публічній папці (`uploads/`), заборонити там виконання PHP через `.htaccess`:
 
-  ```apacheconf title="uploads/.htaccess"
+  ```apache title="uploads/.htaccess"
   # Не виконувати жодних скриптів у цій папці
   <FilesMatch "\.(php|phtml|phar|php\d)$">
       Require all denied
