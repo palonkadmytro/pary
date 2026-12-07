@@ -20,7 +20,7 @@ const hasMeta = t || data.pair || data.date || data.deadline || data.teacher || 
 				</span>
 			)}
 			{data.pair && <span class="chip">Пара №{data.pair}</span>}
-			{data.topic && <span class="chip">Тема {data.topic}</span>}
+			{data.topic && <span class="chip">{data.type === 'self' ? `Самостійна робота №${data.topic}` : `Тема ${data.topic}`}</span>}
 			{data.date && (
 				<span class="chip">
 					<Icon name="seti:clock" size="1rem" />

@@ -44,7 +44,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 							<span class="pair-body">
 								<span class="pair-top">
 									{p.data.pair && <span class="pair-num">#{p.data.pair}</span>}
-									{p.data.topic && <span class="pair-date">Тема {p.data.topic}</span>}
+									{p.data.topic && <span class="pair-date">{p.data.type === 'self' ? `СР №${p.data.topic}` : `Тема ${p.data.topic}`}</span>}
 									{t && <span class={`chip chip--${t.variant} chip--sm`}>{t.label}</span>}
 									{p.data.date && <span class="pair-date">{formatDate(p.data.date)}</span>}
 									{p.data.deadline && (
